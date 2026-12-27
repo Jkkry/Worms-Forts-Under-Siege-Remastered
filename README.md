@@ -1,0 +1,1 @@
+I made this remaster because I love this installment, and it hurts me to see it so abandoned. That's why all the textures are improved, the bugs are fixed, and all you need to do is buy the game on GOG or get it some other way, and you can play :)
